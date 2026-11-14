@@ -1,4 +1,4 @@
-# AI-Powered Dynamic Traffic Signal Optimization
+# AI-Powered Dynamic Traffic Signal Optimizatize
 
 > **Real-Time Computer Vision & Adaptive Traffic Control Engine**  
 > Powered by OpenCV (MOG2 Background Subtraction), Dynamic Queue Density Scaling, and Emergency Vehicle (EV) Preemption Override.
